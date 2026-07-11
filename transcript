@@ -1,0 +1,5 @@
+#!/bin/bash
+# CLI launcher — uses the tool's own virtual environment.
+# Usage:  ./transcript <youtube-url-or-id> [options]
+cd "$(dirname "$0")" || exit 1
+exec ./.venv/bin/python yt_transcript.py "$@"

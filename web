@@ -1,0 +1,4 @@
+#!/bin/bash
+# Web UI launcher — starts the local server, then open http://127.0.0.1:5000
+cd "$(dirname "$0")" || exit 1
+exec ./.venv/bin/python app.py

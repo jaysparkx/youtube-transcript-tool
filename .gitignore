@@ -1,0 +1,18 @@
+# Virtual environment (rebuilt locally — see README)
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local output files
+*.srt
+*.vtt
+transcript.txt
+server.log
