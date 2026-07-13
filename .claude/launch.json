@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ixrwa-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "/Users/spark/Desktop/landing page IX", "run", "dev"],
+      "autoPort": true,
+      "port": 3000
+    }
+  ]
+}
